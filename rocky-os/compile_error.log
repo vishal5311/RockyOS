@@ -1,0 +1,34 @@
+   Compiling rustix v1.1.3
+   Compiling cranelift-isle v0.105.4
+   Compiling cap-std v2.0.2
+   Compiling wasmtime-fiber v18.0.4
+   Compiling wasmtime-cache v18.0.4
+   Compiling wasmtime-runtime v18.0.4
+   Compiling cap-fs-ext v2.0.2
+   Compiling wasi-common v18.0.4
+   Compiling cranelift-codegen v0.105.4
+   Compiling fs-set-times v0.20.3
+   Compiling memfd v0.6.5
+   Compiling cap-primitives v2.0.2
+   Compiling cap-time-ext v2.0.2
+   Compiling system-interface v0.26.1
+   Compiling cap-net-ext v2.0.2
+   Compiling cranelift-frontend v0.105.4
+   Compiling cranelift-native v0.105.4
+   Compiling wasmtime-cranelift-shared v18.0.4
+   Compiling cranelift-wasm v0.105.4
+   Compiling wasmtime-cranelift v18.0.4
+   Compiling wasmtime v18.0.4
+   Compiling wiggle v18.0.4
+   Compiling wasmtime-wasi v18.0.4
+   Compiling init v0.1.0 (/mnt/c/Users/visha/Rocky OS/rocky-os/runtime)
+error[E0308]: `?` operator has incompatible types
+  --> src/main.rs:29:24
+   |
+29 |         .preopened_dir(std::fs::File::open("/")?, "/")?
+   |                        ^^^^^^^^^^^^^^^^^^^^^^^^^ expected `Dir`, found `File`
+   |
+   = note: `?` operator cannot convert from `std::fs::File` to `wasmtime_wasi::Dir`
+
+For more information about this error, try `rustc --explain E0308`.
+error: could not compile `init` (bin "init") due to 1 previous error

@@ -1,0 +1,66 @@
+   Compiling proc-macro2 v1.0.106
+   Compiling quote v1.0.44
+   Compiling zerocopy v0.8.39
+   Compiling object v0.37.3
+   Compiling crossbeam-utils v0.8.21
+   Compiling libm v0.2.16
+   Compiling getrandom v0.3.4
+   Compiling serde v1.0.228
+   Compiling syn v1.0.109
+   Compiling thiserror v1.0.69
+   Compiling ahash v0.8.12
+   Compiling smartstring v1.0.1
+   Compiling target-features v0.1.6
+   Compiling crossbeam-epoch v0.9.18
+   Compiling polars-compute v0.39.2
+   Compiling crossbeam-deque v0.8.6
+   Compiling polars-core v0.39.2
+   Compiling rayon-core v1.13.0
+   Compiling syn v2.0.114
+   Compiling num-traits v0.2.19
+   Compiling rustversion v1.0.22
+   Compiling rayon v1.11.0
+   Compiling chrono v0.4.43
+   Compiling argminmax v0.6.3
+   Compiling ar_archive_writer v0.5.1
+   Compiling ppv-lite86 v0.2.21
+   Compiling hashbrown v0.14.5
+   Compiling rand_chacha v0.3.1
+   Compiling psm v0.1.30
+   Compiling rand v0.8.5
+   Compiling serde_derive v1.0.228
+   Compiling thiserror-impl v1.0.69
+   Compiling bytemuck_derive v1.10.2
+   Compiling recursive-proc-macro-impl v0.1.1
+   Compiling rand_distr v0.4.3
+   Compiling multiversion-macros v0.7.4
+   Compiling strum_macros v0.25.3
+   Compiling stacker v0.1.23
+   Compiling recursive v0.1.1
+   Compiling bytemuck v1.25.0
+   Compiling multiversion v0.7.4
+   Compiling polars-arrow-format v0.1.0
+   Compiling polars-error v0.39.2
+   Compiling polars-utils v0.39.2
+   Compiling polars-arrow v0.39.2
+   Compiling polars-row v0.39.2
+   Compiling polars-parquet v0.39.2
+   Compiling polars-io v0.39.2
+   Compiling polars-ops v0.39.2
+   Compiling polars-plan v0.39.2
+   Compiling polars-lazy v0.39.2
+   Compiling polars v0.39.2
+   Compiling ds v0.1.0 (/mnt/c/Users/visha/Rocky OS/rocky-os/wasm/ds)
+error[E0308]: mismatched types
+  --> src/main.rs:32:16
+   |
+32 |         if let Ok(m) = s.mean() {
+   |                ^^^^^   -------- this expression has type `Option<f64>`
+   |                |
+   |                expected `Option<f64>`, found `Result<_, _>`
+   |
+   = note: expected enum `Option<f64>`
+              found enum `Result<_, _>`
+
+For more information about this error, try `rustc --explain E0308`.
+error: could not compile `ds` (bin "ds") due to 1 previous error

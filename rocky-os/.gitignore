@@ -1,0 +1,29 @@
+# Build artifacts
+target/
+/target
+**/*.rs.bk
+**/*.toml.bk
+
+# Kernel and temporary build files
+kernel/
+linux-*/
+bzImage
+rootfs.cpio
+initramfs.cpio.gz
+vmlinuz*
+
+# Root filesystem (generated)
+rootfs/
+!rootfs/.keep
+
+# WASM build artifacts
+wasm/**/target/
+
+# Editor/IDE files
+.vscode/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,15 @@
+[package]
+name = "init"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# Dependencies removed for minimal boot test
+# wasmtime = "1.0"
+# wasmtime-wasi = "1.0"
+# anyhow = "1.0"
+
+[profile.release]
+lto = true
+strip = true
+opt-level = "z"
